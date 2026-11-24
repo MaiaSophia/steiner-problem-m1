@@ -1,13 +1,27 @@
 # The Steiner Problem — May 2026
 
-📄 [Sophia Projet M1 Steiner Problem.pdf](Sophia%20Projet%20M1%20Steiner%20Problem.pdf) · 19 pages · written in English
-🎤 [Présentation_TER_Steiner.pptx](Pr%C3%A9sentation_TER_Steiner.pptx) · slides of the oral presentation
+<img src="figures/soap-bubbles.png" alt="Soap bubbles meeting along curves" width="320">
+
+📄 [Sophia-MAI-M1-Steiner-Problem.pdf](Sophia-MAI-M1-Steiner-Problem.pdf) · 19 pages · written in English
+🎤 [Presentation-TER-Steiner.pptx](Presentation-TER-Steiner.pptx) · slides of the oral presentation
 
 **Date:** May 2026
 **Context:** written as part of my coursework, M1 research project (TER) in
 mathematics at Université Paris-Est Créteil (UPEC), supervised by
 **Vincent Millot**.
 **Authors:** Sophia MAI and Clo REYNAUD.
+
+## Main result
+
+If $E$ is a metric space in which every closed ball is compact, then for any
+finite set of points that can be joined by a connected closed set of finite
+length, there exists a connected closed set containing these points whose
+length (1-dimensional Hausdorff measure) is minimal. In other words, a
+solution to the Steiner problem exists in $E$.
+
+The proof uses the direct method of the calculus of variations: Blaschke's
+theorem gives compactness for the Hausdorff distance, and Gołąb's theorem
+gives lower semicontinuity of the Hausdorff measure along connected sets.
 
 ## Contents
 
@@ -29,5 +43,7 @@ and P. Tilli, *Topics on Analysis in Metric Spaces*.
 
 ## Files
 
+- `Sophia-MAI-M1-Steiner-Problem.pdf`: the report
+- `Presentation-TER-Steiner.pptx`: the slides
 - `template.tex`, `prefix.tex`, `template.bib`, `my_biblatex.sty`: LaTeX source
-- `*.png`: figures
+- `figures/`: images used in the report
